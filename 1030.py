@@ -130,14 +130,14 @@ def display_all_students():
 def display_menu():
     """显示系统菜单"""
     menu_items = [
-        "=" * 30,
+        "=" * 35,
         "学生管理系统 V10.0",
         "1.添加学生信息",
         "2.删除学生信息",
         "3.修改学生信息",
         "4.查询所有学生信息",
         "0.退出系统",
-        "=" * 30
+        "=" * 35
     ]
 
     for item in menu_items:
